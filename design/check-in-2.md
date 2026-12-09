@@ -1,5 +1,15 @@
 # Environment check-in 2
 
+## Executive summary
+
+Team One is developing a solar-powered collector for fog-prone UAE roads. Its primary goal is to give drivers a longer sightline through a short stretch of fog. Its second goal is to recover water for potential irrigation. The first prototype will test a curved perforated metal sheet on the bench. A later closed-course trial will measure how far any visibility improvement extends from the shoulder into the middle lane.
+
+[Full proposal and component list](README.md)
+
+[![Preview the proposal PDF](media/collection-bay.jpg)](Roadside-Fog-Concept.pdf)
+
+## Team plan
+
 [Illustrated sheet collector and roadside concept (PDF)](Roadside-Fog-Concept.pdf)
 
 We are developing roadside fog collectors for two purposes: improving a driver's sightline during fog and recovering water for potential irrigation. We propose modular panels on both shoulders of a short UAE road segment, mounted between suitable light poles or on dedicated supports. The aim is a clearer middle lane even while fog persists outside the corridor. The illustrations show the intended effect; the reach and duration of any clearing still need testing.

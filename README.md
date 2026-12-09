@@ -1,9 +1,9 @@
 # Roadside fog control and water recovery
 
-Team One · Tatweer Environment track · Concept development
+Team One · Tatweer Environment track · Prototype in development
 
-Can a pair of roadside collectors improve driver-level visibility across a short road segment while recovering water? Our first milestone compares a curved perforated-metal collector with a rail-style collector. The proposed second phase tests modular solar panels on a closed course.
+Our chosen collector is a **curved perforated metal sheet**. Fog droplets collect on the sheet and drain into a gutter. First we will measure assisted and passive collection on the same sheet. Then we will evaluate modular solar-powered bays on both shoulders of a closed road segment, measuring visibility at driver height in the middle lane and water recovered.
 
-[Illustrated design, seven concept views and validation plan (PDF)](design/Roadside-Fog-Concept.pdf) · [Check-in overview](design/check-in-2.md)
+[Open the illustrated concept PDF](design/Roadside-Fog-Concept.pdf) · [Read the check-in plan](design/check-in-2.md)
 
-The visualizations depict design intent. Team performance measurements are pending.
+The seven visualizations depict design intent. Team performance measurements are pending.
